@@ -68,7 +68,7 @@ export default function Navbar({ onOpenSearch, onCallClick }: NavbarProps) {
             <MitLogo className="w-10 h-10" />
             <div className="flex flex-col">
               <span className="text-xl sm:text-[22px] font-black tracking-tight text-[#111827]">
-                MICRON  INFOtECH
+                Micron  Infotech
               </span>
               <span className="text-[10px] font-bold tracking-widest text-[#64748b] uppercase -mt-0.5">
                 LEARN SKILLS • GET PLACED
